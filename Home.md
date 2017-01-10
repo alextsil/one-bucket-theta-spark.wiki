@@ -3,4 +3,4 @@ Results will be saved at : `/media/joinOutput/out`
 
 - `out` folder must not exist
 
-Results tuples will be saved in a text file.
+Join tuples will be saved in a text file.
