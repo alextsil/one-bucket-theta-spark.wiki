@@ -1,1 +1,1 @@
-Welcome to the one-bucket-theta-spark wiki!
+https://github.com/alextsil/one-bucket-theta-spark/wiki/Deploy-jar-in-local-cluster-mode
