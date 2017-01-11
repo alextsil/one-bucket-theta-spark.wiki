@@ -2,6 +2,8 @@
 - Stores, size = 12
 - Customer_address, size = 50.000
 
+(scale factor = 1)
+
 ### Tuple count
 - Cartesian size = 600.000
 - Join on "zip" field size = 618
