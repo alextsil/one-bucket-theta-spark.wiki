@@ -6,7 +6,7 @@
 
 ### Tuple count
 - Cartesian size = 600.000
-- Join on "zip" field size = 618
+- Equi-join on "zip" field size = 618
 - Tuples with null "zip" field = 18156 (after cartesian)
 - Theta join result count = 581226
 
