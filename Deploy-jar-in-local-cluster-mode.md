@@ -10,5 +10,5 @@ cd [spark installation dir]
 
 
 ### Spark submit jar, parameters [num-of-workers-in-cluster] [Small dataset path] [Large dataset path]
-`./bin/spark-submit --executor-memory 1G --class "Main" --master spark://shqa:7077 /home/alextsil/Downloads/firsttry.jar 2 /media/alextsil/sparkPerfData/tpcds/store/part-r-00000-6f481877-b677-415c-b8c7-1ac8d85573f1.snappy.parquet /media/alextsil/sparkPerfData/tpcds/customer_address/part-r-00000-058f9f85-1fb3-462f-9665-1c1919ab1556.snappy.parquet`
+`./bin/spark-submit --executor-memory 1G --class "Main" --master spark://shqa:7077 /home/alextsil/Downloads/firsttry.jar 4 /media/alextsil/sparkPerfData/tpcds/store/part-r-00000-6f481877-b677-415c-b8c7-1ac8d85573f1.snappy.parquet /media/alextsil/sparkPerfData/tpcds/customer_address/part-r-00000-058f9f85-1fb3-462f-9665-1c1919ab1556.snappy.parquet`
 
