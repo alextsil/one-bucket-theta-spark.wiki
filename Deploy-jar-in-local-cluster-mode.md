@@ -10,6 +10,6 @@ cd [spark installation dir]
 
 
 ### Spark submit jar, parameters [num-of-workers-in-cluster] [Small dataset path] [Large dataset path]
-`sudo ./bin/spark-submit --executor-memory 1G --class "Main" --master spark://shqa:7077 /home/alextsil/Downloads/firsttry.jar 4 /media/alextsil/sparkPerfData/tpcds/store/16kstores.parquet /media/alextsil/sparkPerfData/tpcds/customer_address/50kca.parquet`
+`sudo ./bin/spark-submit --executor-memory 1G --class "Main" --master spark://shqa:7077 /home/alextsil/Downloads/one-bucket-theta-spark_2.11-0.7.jar 4 /media/alextsil/sparkPerfData/tpcds/store/16kstores.parquet /media/alextsil/sparkPerfData/tpcds/customer_address/50kca.parquet`
 
 //sudo to allow workers to make dirs and files
