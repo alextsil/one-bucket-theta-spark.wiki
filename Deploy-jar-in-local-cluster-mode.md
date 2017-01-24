@@ -5,7 +5,7 @@ cd [spark installation dir]
 ### Deploy master
 `./sbin/start-master.sh`
 
-### Deploy workers (2 in this example, so run this 2 times)
+### Deploy worker(s)
 `sudo ./bin/spark-class org.apache.spark.deploy.worker.Worker spark://shqa:7077 -c 1 -m 1G`
 
 
